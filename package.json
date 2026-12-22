@@ -1,6 +1,6 @@
 {
   "name": "@angular/cdk-experimental",
-  "version": "22.3.4+sha-e8a0635",
+  "version": "22.3.4+sha-a72f0a2",
   "description": "Experimental components for Angular CDK",
   "repository": {
     "type": "git",
@@ -12,7 +12,7 @@
   },
   "homepage": "https://github.com/angular/components#readme",
   "peerDependencies": {
-    "@angular/cdk": "22.3.4+sha-e8a0635",
+    "@angular/cdk": "22.3.4+sha-a72f0a2",
     "@angular/core": "^22.0.0 || ^23.0.0"
   },
   "devDependencies": {
